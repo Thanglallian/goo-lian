@@ -1,3 +1,4 @@
+#Hi! Good job Lian
 set -u
 
 input_dir=$1
